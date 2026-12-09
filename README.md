@@ -18,10 +18,10 @@ Dockerized `kubectl` with useful tools.
 | `:1.36.8-envsubst-git-jq-kustomize-sops-ssh-yq` | [View](variants/1.36.8-envsubst-git-jq-kustomize-sops-ssh-yq) |
 | `:1.36.8-envsubst-git-jq-kustomize-sops-ssh-step-yq` | [View](variants/1.36.8-envsubst-git-jq-kustomize-sops-ssh-step-yq) |
 | `:1.36.8-git-pwsh-sops-step` | [View](variants/1.36.8-git-pwsh-sops-step) |
-| `:1.35.11` | [View](variants/1.35.11) |
-| `:1.35.11-envsubst-git-jq-kustomize-sops-ssh-yq` | [View](variants/1.35.11-envsubst-git-jq-kustomize-sops-ssh-yq) |
-| `:1.35.11-envsubst-git-jq-kustomize-sops-ssh-step-yq` | [View](variants/1.35.11-envsubst-git-jq-kustomize-sops-ssh-step-yq) |
-| `:1.35.11-git-pwsh-sops-step` | [View](variants/1.35.11-git-pwsh-sops-step) |
+| `:1.35.12` | [View](variants/1.35.12) |
+| `:1.35.12-envsubst-git-jq-kustomize-sops-ssh-yq` | [View](variants/1.35.12-envsubst-git-jq-kustomize-sops-ssh-yq) |
+| `:1.35.12-envsubst-git-jq-kustomize-sops-ssh-step-yq` | [View](variants/1.35.12-envsubst-git-jq-kustomize-sops-ssh-step-yq) |
+| `:1.35.12-git-pwsh-sops-step` | [View](variants/1.35.12-git-pwsh-sops-step) |
 | `:1.34.13` | [View](variants/1.34.13) |
 | `:1.34.13-envsubst-git-jq-kustomize-sops-ssh-yq` | [View](variants/1.34.13-envsubst-git-jq-kustomize-sops-ssh-yq) |
 | `:1.34.13-envsubst-git-jq-kustomize-sops-ssh-step-yq` | [View](variants/1.34.13-envsubst-git-jq-kustomize-sops-ssh-step-yq) |
