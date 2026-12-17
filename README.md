@@ -10,7 +10,11 @@ Dockerized `kubectl` with useful tools.
 
 | Tag | Dockerfile Build Context |
 |:-------:|:---------:|
-| `:1.37.4`, `:latest` | [View](variants/1.37.4) |
+| `:1.38.0`, `:latest` | [View](variants/1.38.0) |
+| `:1.38.0-envsubst-git-jq-kustomize-sops-ssh-yq` | [View](variants/1.38.0-envsubst-git-jq-kustomize-sops-ssh-yq) |
+| `:1.38.0-envsubst-git-jq-kustomize-sops-ssh-step-yq` | [View](variants/1.38.0-envsubst-git-jq-kustomize-sops-ssh-step-yq) |
+| `:1.38.0-git-pwsh-sops-step` | [View](variants/1.38.0-git-pwsh-sops-step) |
+| `:1.37.4` | [View](variants/1.37.4) |
 | `:1.37.4-envsubst-git-jq-kustomize-sops-ssh-yq` | [View](variants/1.37.4-envsubst-git-jq-kustomize-sops-ssh-yq) |
 | `:1.37.4-envsubst-git-jq-kustomize-sops-ssh-step-yq` | [View](variants/1.37.4-envsubst-git-jq-kustomize-sops-ssh-step-yq) |
 | `:1.37.4-git-pwsh-sops-step` | [View](variants/1.37.4-git-pwsh-sops-step) |
